@@ -11,7 +11,7 @@ local grapple = ns.nodeMaker{
 local REQ_GRAPPLE = 'Requires: Stormforged Grapple Launcher'
 ns.RegisterPoints(634, { -- Stormheim
     [27335749] = {quest=38529, label=ns.CHEST, note="Cave entrance @ 31.4, 57.1", path=31405710},
-    [31105600] = {quest=38676, currency=ORDER, label=ns.CHEST_SM},
+    [31105600] = {quest=38676, loot={ns.rewards.Currency(1220)}, label=ns.CHEST_SM},
     [32054719] = {quest=43196, label=ns.CHEST},
     [32742791] = {quest=38490, label=ns.CHEST, note="Cave entrance @ 33.6, 27.3", path=33602730},
     [33143607] = {quest=38495, label=ns.CHEST},
