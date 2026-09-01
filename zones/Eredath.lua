@@ -1,7 +1,5 @@
 local myname, ns = ...
 
-ns.map_spellids[882] = true
-
 ns.RegisterPoints(882, { -- Eredath
     [27284015] = {quest=48750, criteria=37601, note="You will need a Glider", path=31924519}, -- Shattered House Chest
     [39605060] = { -- Void-Tinged Chest

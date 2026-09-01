@@ -1,7 +1,5 @@
 local myname, ns = ...
 
-ns.map_spellids[885] = true
-
 ns.RegisterPoints(885, { -- Antoran Wastes
     [49135934] = {quest=49020, criteria=37698, note="Behind the waterfall"}, -- Legion Treasure Hoard
     [52102720] = {quest=49019, criteria=37697, note="Requires Light's Judgement"}, -- Fel-Bound Chest

@@ -1,7 +1,5 @@
 local myname, ns = ...
 
-ns.map_spellids[830] = true
-
 ns.RegisterPoints(830, { -- Krokuun
     [48505890] = {quest=48886, criteria=37594}, -- Lost Krokul Chest
     [51257624] = {quest=48884, criteria=37592, loot={153304}, path=50667531, note="Requires Lightforge Warframe. Jump on the rubble.", minimap=true, vignette=2291}, -- Krokuul Emergency Cache (48876 for opening)

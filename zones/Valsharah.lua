@@ -1,6 +1,9 @@
 local myname, ns = ...
 
-ns.map_spellids[641] = 185719
+local TREASURE = {
+    achievement=11258,
+    requires=ns.conditions.AuraInactive(185719),
+}
 
 ns.RegisterPoints(641, { -- Val'sharah
     [33815826] = {quest=39081, label=ns.CHEST},
@@ -50,12 +53,12 @@ ns.RegisterPoints(641, { -- Val'sharah
     [68334060] = {quest=39073, label=ns.CHEST_SM},
     [69475999] = {quest=38781, label=ns.CHEST_SM},
     [70225704] = {quest=38783, label=ns.CHEST_SM},
-}, {achievement=11258})
+}, TREASURE)
 
 ns.RegisterPoints(642, { -- Darkpens, Val'sharah
     [42018849] = {quest=39085, label=ns.CHEST_SM, note="In water at bottom of stairs"},
     [50905168] = {quest=39086, label=ns.CHEST_GLIM},
-}, {achievement=11258})
+}, TREASURE)
 
 -- Rares
 

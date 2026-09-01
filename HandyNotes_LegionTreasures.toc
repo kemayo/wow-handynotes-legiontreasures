@@ -11,6 +11,7 @@
 ## X-Wago-ID: 0mKOnY6x
 ## SavedVariables: HandyNotes_LegionTreasuresDB
 ## RequiredDeps: HandyNotes
+## AllowLoadGameType: standard
 
 handler\handler.xml
 

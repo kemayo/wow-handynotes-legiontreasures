@@ -1,8 +1,11 @@
 local myname, ns = ...
 
-ns.map_spellids[650] = 188741
-
 -- skyhold unlock: 41359 @ thunder totem 750 39564199
+
+local TREASURE = {
+    achievement=11257,
+    requires=ns.conditions.AuraInactive(188741),
+}
 
 ns.RegisterPoints(650, { -- Highmountain
     [36616213] = {quest=40488, label=ns.CHEST},
@@ -46,38 +49,38 @@ ns.RegisterPoints(650, { -- Highmountain
     [51603740] = ns.path{quest={40496, 40497, 40406}, label="Rockcrawler Chasm"},
     [48103390] = ns.path{quest={40496, 40497, 40406}, label="Rockcrawler Chasm"},
     [32206680] = {achievement=10774, loot={{139773, toy=true}}}, -- Emerald Winds
-}, {achievement=11257})
+}, TREASURE)
 ns.RegisterPoints(651, { -- BitestoneEnclave, Highmountain
     [85213787] = {quest=40489, label=ns.CHEST},
-}, {achievement=11257})
+}, TREASURE)
 ns.RegisterPoints(655, { -- LifespringCavern, Lower, Highmountain
     [39505740] = {quest=40476, label=ns.CHEST_GLIM},
-}, {achievement=11257})
+}, TREASURE)
 ns.RegisterPoints(656, { -- LifespringCavern, Upper, Highmountain
     [61703450] = {quest=40476, label=ns.CHEST_GLIM},
-}, {achievement=11257})
+}, TREASURE)
 ns.RegisterPoints(659, { -- StonedarkGrotto, Highmountain
     [35987235] = {quest=40478, label=ns.CHEST},
-}, {achievement=11257})
+}, TREASURE)
 ns.RegisterPoints(654, { -- MucksnoutDen, Highmountain
     [60592533] = {quest=40494, label=ns.CHEST},
-}, {achievement=11257})
+}, TREASURE)
 ns.RegisterPoints(750, { -- ThunderTotem, Highmountain
     [13715555] = {quest=40491, label=ns.CHEST_SM},
     [63435929] = {quest=39531, loot={141322}, label="A Steamy Jewelry Box"},
     [50667537] = {quest=40472, label=ns.CHEST_SM},
     [32354174] = {quest=40475, label=ns.CHEST_SM, note="On a boat"},
     [31843842] = {quest=44352, label=ns.CHEST, note="Underwater cave, below the boat"},
-}, {achievement=11257})
+}, TREASURE)
 ns.RegisterPoints(652, { -- ThunderTotemInterior, Highmountain
     [62946793] = {quest=40471, label=ns.CHEST},
-}, {achievement=11257})
+}, TREASURE)
 ns.RegisterPoints(657, { -- Path of Huln, floor 1, Highmountain
     [52002890] = ns.path{quest=39606, label="Titan Waygate"},
     [59304130] = {quest=39606, label="Treasures of Deathwing", note="Take the Waygate to get up, and use the brazier"},
     [40215031] = {quest=40509, label=ns.CHEST},
     [60425458] = {quest=40508, label=ns.CHEST_SM},
-}, {achievement=11257})
+}, TREASURE)
 
 -- Rares
 

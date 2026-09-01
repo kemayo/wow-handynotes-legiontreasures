@@ -2,7 +2,10 @@ local myname, ns = ...
 
 -- skyhold unlock: 41360 60175223
 
-ns.map_spellids[634] = 182957
+local TREASURE = {
+    achievement=11259,
+    requires=ns.conditions.AuraInactive(182957),
+}
 
 local grapple = ns.nodeMaker{
     label="Grapple start point",
@@ -73,17 +76,17 @@ ns.RegisterPoints(634, { -- Stormheim
     [78427138] = {quest=43307, label=ns.CHEST, note="*Really* requires the Stormforged Grapple Launcher", path=grapple{75846406, note="Route *requires* taking some falling damage, I think."}},
     [81876750] = {quest=40099, label=ns.CHEST},
     [82405451] = {quest=43191, label=ns.CHEST_SM},
-}, {achievement=11259})
+}, TREASURE)
 
 ns.RegisterPoints(649, { -- Helheim in Stormheim
     [79842471] = {quest=38510, label=ns.CHEST_SM},
     [83322456] = {quest=38503, label=ns.CHEST, note="Underwater in a ship"},
     [19634698] = {quest=38516, label=ns.CHEST},
     [60845332] = {quest=38383, label=ns.CHEST_SM},
-}, {achievement=11259})
+}, TREASURE)
 ns.RegisterPoints(636, { -- Stormscale Cavern, Stormheim
     [20134125] = {quest=38529, label=ns.CHEST},
-}, {achievement=11259})
+}, TREASURE)
 
 -- Rares
 

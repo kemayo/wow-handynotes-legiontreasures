@@ -2,7 +2,10 @@ local myname, ns = ...
 
 -- skyhold unlock: 44062 or 43954 @33094821
 
-ns.map_spellids[680] = 199416
+local TREASURE = {
+    achievement=11260,
+    requires=ns.conditions.AuraInactive(199416),
+}
 
 local grapple = ns.nodeMaker{
     label="Grapple start point",
@@ -59,23 +62,23 @@ ns.RegisterPoints(680, { -- Suramar
     [81965745] = {quest=43861, label=ns.CHEST_SM, note="Entrance @ 79.3, 57.4", path=79305740},
     [83126933] = {quest=43863, label=ns.CHEST},
     [83975764] = {quest=43862, label=ns.CHEST},
-}, {achievement=11260})
+}, TREASURE)
 
 ns.RegisterPoints(682, { -- Felsoul Hold, Suramar ("SuramarLegionScar")
     [40502903] = {quest=40902, label=ns.CHEST_SM},
     [54573780] = {quest=43835, label=ns.CHEST_SM},
-}, {achievement=11260})
+}, TREASURE)
 ns.RegisterPoints(684, { -- Temple of Fal'adora, Suramar
     [38605414] = {quest=43838, label=ns.CHEST_SM, note="Downstairs"},
-}, {achievement=11260})
+}, TREASURE)
 ns.RegisterPoints(685, { -- Falanaar Tunnels, Suramar
     [58307020] = {quest=43840, label=ns.CHEST}, -- also triggered 43839
     [35433240] = {quest=43747, loot={141655}, label="Shimmering Ancient Mana Cluster", vignette=1556},
     [48644258] = {quest=43839, label=ns.CHEST_SM, note="Climb spiderweb"}, -- TODO: verify location
-}, {achievement=11260})
+}, TREASURE)
 ns.RegisterPoints(686, { -- Elor'shan
     [49301730] = {quest=43743, loot={141655}, label="Shimmering Ancient Mana Cluster"},
-}, {achievement=11260})
+}, TREASURE)
 
 ns.RegisterPoints(ns.SURAMAR, {
     [58653375] = {quest=40692, label="Warp Cache", loot={139890,139786,138783}, note="In the cave high up, accessible via flight or Telemancy to \"Storage\""},

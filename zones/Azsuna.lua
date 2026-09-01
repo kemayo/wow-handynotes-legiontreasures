@@ -1,6 +1,9 @@
 local myname, ns = ...
 
-ns.map_spellids[630] = 182958
+local TREASURE = {
+    achievement=11256,
+    requires=ns.conditions.AuraInactive(182958),
+}
 
 ns.RegisterPoints(630, { -- Azsuna
     [26254713] = {quest=44105, label=ns.CHEST_SM},
@@ -48,17 +51,17 @@ ns.RegisterPoints(630, { -- Azsuna
     [65462961] = {quest=42958, label=ns.CHEST_SM},
     [66064345] = {quest=40751, label=ns.CHEST_SM},
     [68872973] = {quest=44103, label=ns.CHEST_SM, note="Underwater cave, entrance is on east side of cliff"},
-}, {achievement=11256})
+}, TREASURE)
 
 ns.RegisterPoints(631, { -- NarthalasAcademy, Azsuna
     [62458451] = {quest=42284, label=ns.CHEST_SM},
     [71212211] = {quest=42285, label=ns.CHEST_SM, note="Door opens after you finish nearby quests"},
-}, {achievement=11256})
+}, TREASURE)
 
 ns.RegisterPoints(632, { -- OceanusCove, Azsuna
     [69294839] = {quest=37649, label=ns.CHEST_GLIM},
     [45346686] = {quest=42291, label=ns.CHEST_SM},
-}, {achievement=11256})
+}, TREASURE)
 
 -- Rares
 
@@ -94,7 +97,9 @@ ns.RegisterPoints(630, { -- Azsuna
         note="Ley Portal @ 60.3, 46.3; kill the stallions",
         path={60304630, label="Ley Portal", atlas="MagePortalAlliance"},
     },
-}, {achievement=11261})
+}, {
+    achievement=11261
+})
 
 ns.RegisterPoints(630, { -- Azsuna
     [29255365] = {quest=42417, npc=107327, loot={129079}}, -- Bilebrain
